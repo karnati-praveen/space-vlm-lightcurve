@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# model + run artifacts
+checkpoints/
+outputs/
+runs/
+*.pth
+*.pt
+*.ckpt
+
+# data caches
+.lightkurve-cache/
+.lightkurve/
+mastDownload/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

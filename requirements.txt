@@ -1,0 +1,6 @@
+torch>=2.0
+transformers>=4.30
+lightkurve>=2.4
+huggingface_hub>=0.20
+numpy>=1.23
+matplotlib>=3.5
