@@ -1,5 +1,7 @@
 # space-vlm-lightcurve
 
+**Live demo:** https://playful-toffee-4208d5.netlify.app/
+
 **SpaceVLM** is a Vision-Language Model that ingests NASA TESS / Kepler stellar
 light curves and emits natural-language descriptions of what it sees
 ("Anomaly detected... sharp transit suggesting an exoplanet").
